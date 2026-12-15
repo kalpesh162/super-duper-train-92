@@ -22,6 +22,8 @@ public class StudentShowServlet extends HttpServlet {
 		resp.setContentType("text/html");
 		PrintWriter out = resp.getWriter();
 
+		out.print("<body bgcolor='red'>");
+		
 		String id = req.getParameter("id");
 		String name = req.getParameter("name");
 		String marks = req.getParameter("marks");
@@ -31,7 +33,7 @@ public class StudentShowServlet extends HttpServlet {
 		out.print("<h1>" + name.toUpperCase() + "</h1>");
 		out.print("<br>");
 		out.print("<h1>" + marks + "</h1>");
-
+		out.print("</body>");
 	}
 
 }
