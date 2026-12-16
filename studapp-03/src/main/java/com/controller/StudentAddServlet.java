@@ -9,6 +9,8 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
+import com.dao.StudentDAO;
+import com.dao.StudentDAOImpl;
 import com.model.Student;
 
 @WebServlet("/save")
@@ -31,11 +33,18 @@ public class StudentAddServlet extends HttpServlet {
 		Student student=new Student(name, marks);
 		
 		// Create Object of DAO
+		StudentDAO dao=new StudentDAOImpl();
 		
 		// pass Student
+		int res=dao.addStudent(student);
 		
 		// get Result
-		
+		if(res>0) {
+			out.print("<h1> SUCCESS !!! </h1>");
+		}
+		else {
+			out.print("<h1> FAILED !!! </h1>");
+		}
 		
 		
 		
