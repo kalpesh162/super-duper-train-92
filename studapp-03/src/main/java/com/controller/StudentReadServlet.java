@@ -31,14 +31,23 @@ public class StudentReadServlet extends HttpServlet {
 
 		List<Student> students = dao.getAllStudents();
 
-		for (Student student : students) {
-			out.print(student.getId());
-			out.print(student.getName());
-			out.print(student.getMarks());
-			out.print("<br>");
+		out.print("<table>");
+		out.print("<tr>");
+		out.print("<th>" + "ID" + "</th>");
+		out.print("<th>" + "NAME" + "</th>");
+		out.print("<th>" + "MARKS" + "</th>");
+		out.print("</tr>");
 
+		for (Student student : students) {
+			out.print("<tr>");
+			out.print("<td>" + student.getId() + "</td>");
+			out.print("<td>" + student.getName() + "</td>");
+			out.print("<td>" + student.getMarks() + "</td>");
+
+			out.print("</tr>");
 		}
 
+		out.print("</table>");
 	}
 
 }
