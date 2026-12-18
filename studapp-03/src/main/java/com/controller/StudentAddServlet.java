@@ -22,34 +22,28 @@ public class StudentAddServlet extends HttpServlet {
 
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-		
+
 		response.setContentType("text/html");
-		PrintWriter out=response.getWriter();
-		
-		
-		String name=request.getParameter("name");
-		double marks=Double.parseDouble(request.getParameter("marks"));
-		
-		Student student=new Student(name, marks);
-		
+		PrintWriter out = response.getWriter();
+
+		String name = request.getParameter("name");
+		double marks = Double.parseDouble(request.getParameter("marks"));
+
+		Student student = new Student(name, marks);
+
 		// Create Object of DAO
-		StudentDAO dao=new StudentDAOImpl();
-		
+		StudentDAO dao = new StudentDAOImpl();
+
 		// pass Student
-		int res=dao.addStudent(student);
-		
+		int res = dao.addStudent(student);
+
 		// get Result
-		if(res>0) {
+		if (res > 0) {
 			out.print("<h1> SUCCESS !!! </h1>");
-		}
-		else {
+		} else {
 			out.print("<h1> FAILED !!! </h1>");
 		}
-		
-		
-		
-		
-		
+
 	}
 
 }
