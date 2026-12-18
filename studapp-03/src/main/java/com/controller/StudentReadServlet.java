@@ -31,6 +31,10 @@ public class StudentReadServlet extends HttpServlet {
 
 		List<Student> students = dao.getAllStudents();
 
+		out.print("<head>");
+		out.print("<link rel='stylesheet' href='./css/table.css'>");
+		out.print("</head>");
+		
 		out.print("<table>");
 		out.print("<tr>");
 		out.print("<th>" + "ID" + "</th>");
