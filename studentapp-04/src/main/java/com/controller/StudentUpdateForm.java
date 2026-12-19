@@ -44,13 +44,13 @@ public class StudentUpdateForm extends HttpServlet {
 		out.print("<br>");
 		out.print("<form action='update' method='get'>");
 		out.print(" <label for='studentId'>Student ID:</label>");
-		out.print("<input type='text' name='id' value=" + student.getId() + " readonly >");
+		out.print("<input type='text' name='id' value='" + student.getId() + "' readonly >");
 		out.print("<br>");
 		out.print(" <label for='studentName'>Student Name:</label>");
-		out.print("<input type='text' name='name' value=" + student.getName() + ">");
+		out.print("<input type='text' name='name' value='" + student.getName() + "' >");
 		out.print("<br>");
 		out.print(" <label for='studentMarks'>Student Marks:</label>");
-		out.print("<input type='text' name='marks' value=" + student.getMarks() + ">");
+		out.print("<input type='text' name='marks' value='" + student.getMarks() + "' >");
 		out.print("<br>");
 		out.print("<input type='submit' value='UPDATE'>");
 		out.print("</form>");
