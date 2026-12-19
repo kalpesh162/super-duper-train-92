@@ -33,7 +33,6 @@ public class StudentReadServlet extends HttpServlet {
 		response.setContentType("text/html");
 		PrintWriter out = response.getWriter();
 
-		
 		List<Student> students = dao.getAllStudents();
 
 		out.print("<head>");
@@ -45,6 +44,7 @@ public class StudentReadServlet extends HttpServlet {
 		out.print("<th>" + "ID" + "</th>");
 		out.print("<th>" + "NAME" + "</th>");
 		out.print("<th>" + "MARKS" + "</th>");
+		out.print("<th>" + "DELETE" + "</th>");
 		out.print("</tr>");
 
 		for (Student student : students) {
@@ -52,7 +52,9 @@ public class StudentReadServlet extends HttpServlet {
 			out.print("<td>" + student.getId() + "</td>");
 			out.print("<td>" + student.getName() + "</td>");
 			out.print("<td>" + student.getMarks() + "</td>");
-
+			out.print("<td>");
+			out.print("<a href='delete?id=" + student.getId() + "' >" + "DELETE" + "</a>");
+			out.print("</td>");
 			out.print("</tr>");
 		}
 

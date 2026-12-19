@@ -41,14 +41,14 @@ public class StudentUpdateServlet extends HttpServlet {
 		int id = Integer.parseInt(request.getParameter("id"));
 		Student student = new Student(name, marks);
 		student.setId(id);
-		
+
 		// pass Student
 		int res = dao.updateStudent(student);
 
 		// get Result
 		if (res > 0) {
 			out.print("<h1> SUCCESS !!! </h1>");
-			RequestDispatcher rd=request.getRequestDispatcher("/read");
+			RequestDispatcher rd = request.getRequestDispatcher("/read");
 			rd.forward(request, response);
 		} else {
 			out.print("<h1> FAILED !!! </h1>");
