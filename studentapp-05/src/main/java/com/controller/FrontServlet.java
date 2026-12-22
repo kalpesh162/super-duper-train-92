@@ -3,7 +3,6 @@ package com.controller;
 import java.io.IOException;
 import java.io.PrintWriter;
 
-import javax.servlet.RequestDispatcher;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -31,15 +30,22 @@ public class FrontServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
 		
-		System.out.println("I m In DOGet");
-
-		if (request.getMethod().equals("GET")) {
+		// getURL
+		// extract exact pattern
+		// based on pattern will code
+		
+		StringBuffer sb=request.getRequestURL();
+		//http://localhost:8080/studentapp-05/read
+		String str="http://localhost:8080/studentapp-05";
+		String endPoint=sb.substring(str.length());
+		System.out.println("endPoints "+endPoint);
+		if ("read".equals("/read") && request.getMethod().equals("GET")) {
+			 System.out.println("Im in DO GET");
 			// response.sendRedirect("/studentapp-05/read");
 			response.sendRedirect(request.getContextPath() + "/read");
 
 			System.out.println(request.getContextPath());
-		}
-		
+		}	
 
 	}
 
@@ -67,11 +73,7 @@ public class FrontServlet extends HttpServlet {
 			// get Result
 			if (res > 0) {
 				out.print("<h1> SUCCESS !!! </h1>");
-				/*
-				RequestDispatcher rd = request.getRequestDispatcher("/read");
-				rd.forward(request, response);
-				*/
-				response.sendRedirect(request.getContextPath()+"/read");
+							response.sendRedirect(request.getContextPath()+"/read");
 			} else {
 				out.print("<h1> FAILED !!! </h1>");
 			}
