@@ -37,7 +37,4 @@
 		<url-pattern>/one</url-pattern>
 	</servlet-mapping>
 
-
-
-
 </web-app>
