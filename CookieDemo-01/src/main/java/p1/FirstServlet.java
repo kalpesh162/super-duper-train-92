@@ -25,10 +25,6 @@ public class FirstServlet extends HttpServlet {
 			out.print("<h1>"+name+"</h1>");
 			
 			Cookie cookie=new Cookie("ckid", name);
-			response.addCookie(cookie);
-			
-			
-	
+			response.addCookie(cookie);		
 	}
-
 }

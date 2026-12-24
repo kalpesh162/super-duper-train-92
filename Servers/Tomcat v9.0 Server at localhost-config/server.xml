@@ -160,7 +160,7 @@
              Note: The pattern used is equivalent to using pattern="common" -->
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs" pattern="%h %l %u %t &quot;%r&quot; %s %b" prefix="localhost_access_log" suffix=".txt"/>
 
-      <Context docBase="CookieDemo-01" path="/CookieDemo-01" reloadable="true" source="org.eclipse.jst.jee.server:CookieDemo-01"/></Host>
+      <Context docBase="CookieLoginLogOut" path="/CookieLoginLogOut" reloadable="true" source="org.eclipse.jst.jee.server:CookieLoginLogOut"/></Host>
     </Engine>
   </Service>
 </Server>
