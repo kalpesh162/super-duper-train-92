@@ -160,7 +160,7 @@
              Note: The pattern used is equivalent to using pattern="common" -->
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs" pattern="%h %l %u %t &quot;%r&quot; %s %b" prefix="localhost_access_log" suffix=".txt"/>
 
-      <Context docBase="URLRewriting" path="/URLRewriting" reloadable="true" source="org.eclipse.jst.jee.server:URLRewriting"/></Host>
+      <Context docBase="SessionEx2" path="/SessionEx2" reloadable="true" source="org.eclipse.jst.jee.server:SessionEx2"/></Host>
     </Engine>
   </Service>
 </Server>
