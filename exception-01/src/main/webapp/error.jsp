@@ -8,9 +8,25 @@
 </head>
 <body>
 
+
+
 	<h1 style="color: blue; font-family: cursive;">
 
-		<%= exception %>
+		<%=exception%>
+
+		<br>
+
+		<%=exception.getMessage()%>
+		<br>
+
+		<%
+		exception.getStackTrace();
+		%>
+
+		<br>
+
+		<%=exception.getCause()%>
+
 
 	</h1>
 
