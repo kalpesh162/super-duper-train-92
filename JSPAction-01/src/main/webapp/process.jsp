@@ -1,5 +1,7 @@
+<%@page import="com.model.Student"%>
 <%@ page language="java" contentType="text/html; charset=UTF-8"
 	pageEncoding="UTF-8"%>
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -29,6 +31,10 @@
 
 		<%=student.capitalizeName()%>
 	</h2>
+
+	<hr>
+
+	<%=(Student) request.getAttribute("student")%>
 
 </body>
 </html>

@@ -49,4 +49,11 @@ public class Student implements Serializable {
 		return name.toUpperCase();
 	}
 
+	@Override
+	public String toString() {
+		return "Student [id=" + id + ", name=" + name + ", marks=" + marks + "]";
+	}
+	
+	
+
 }
