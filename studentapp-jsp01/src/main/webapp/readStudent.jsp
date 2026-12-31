@@ -7,6 +7,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Students List</title>
+<link rel='stylesheet' href='./css/table.css'>
 </head>
 <body>
 

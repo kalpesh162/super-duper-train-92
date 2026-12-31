@@ -5,7 +5,8 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Student Update Form</title>
+<link rel='stylesheet' href='./css/form.css'>
 </head>
 <body>
 
